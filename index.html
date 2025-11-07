@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Numbers and Date</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+
+    <script>
+       var day;
+         switch (new Date().getDay()) {
+           case 0:
+             day = "Sunday";
+             break;
+           case 1:
+             day = "Monday";
+             break;
+           case 2:
+             day = "Tuesday";
+             break;
+           case 3:
+             day = "Wednesday";
+             break;
+           case 4:
+             day = "Thursday";
+             break;
+           case 5:
+             day = "Friday";
+             break;
+           case 6:
+             day = "Saturday";
+         }  
+         document.getElementById("demo").innerHTML = "Today is " + day;
+        
+        var date;
+         switch (new Date().getDate()) {
+              case 1:
+                 date = "1st";
+                 break;
+              case 2:
+                 date = "2nd";
+                 break;
+              case 3:
+                 date = "3rd";
+                 break;
+              case 4:
+                 date = "4th";
+                 break;
+              case 5:
+                 date = "5th";
+                 break;
+              case 6:
+                 date = "6th";
+                 break;
+              case 7:
+                 date = "7th";
+                 break;
+              case 8:
+                 date = "8th";
+                 break;
+              case 9:
+                 date = "9th";
+                 break;
+              case 10:
+                 date = "10th";
+                 break;
+              case 11:
+                 date = "11th";
+                 break;
+              case 12:
+                 date = "12th";
+                 break;
+              case 13:
+                 date = "13th";
+                 break;
+              case 14:
+                 date = "14th";
+                 break;
+              case 15:
+                 date = "15th";
+                 break;
+              case 16:
+                 date = "16th";
+                 break;
+              case 17:
+                 date = "17th";
+                 break;
+              case 18:
+                 date = "18th";
+                 break;
+              case 19:
+                 date = "19th";
+                 break;
+              case 20:
+                 date = "20th";
+                 break;
+              case 21:
+                 date = "21st";
+                 break;
+              case 22:
+                 date = "22nd";
+                 break;
+              case 23:
+                 date = "23rd";
+                 break;
+              case 24:
+                 date = "24th";
+                 break;
+              case 25:
+                 date = "25th";
+                 break;
+              case 26:
+                 date = "26th";
+                 break;
+              case 27:
+                 date = "27th";
+                 break;
+              case 28:
+                 date = "28th";
+                 break;
+              case 29:
+                 date = "29th";
+                 break;
+              case 30:
+                 date = "30th";
+                 break;
+              case 31:
+                 date = "31st";
+              
+         }   
+         document.getElementById("demo2").innerHTML += " Date " + date;
+        
+         var month;
+         switch (new Date().getMonth()) {
+           case 0:
+             month = "January";
+             break;
+           case 1:
+             month = "February";
+             break;
+           case 2:
+             month = "March";
+             break;
+           case 3:
+             month = "April";
+             break;
+           case 4:
+             month = "May";
+             break;
+           case 5:
+             month = "June";
+             break;
+           case 6:
+             month = "July";
+             break;
+           case 7:
+             month = "August";
+             break;
+           case 8:
+             month = "September";
+             break;
+           case 9:
+             month = "October";
+             break;
+           case 10:
+             month = "November";
+             break;
+           case 11:
+             month = "December";
+         }
+            document.getElementById("demo3").innerHTML = " Month is " + month + "<br>";
+
+        var randomNum = Math.floor(Math.random() * 100) + 1;
+        document.getElementById("demo3").innerHTML += " Random Number: " + randomNum + "<br>";
+        var roundedrandomNum = Math.round(Math.random() * 100) + 1;
+        document.getElementById("demo3").innerHTML += " and Rounded Random Number: " + roundedrandomNum +"<br> ";
+        
+
+
+
+
+
+
+    </script> 
+
+
+        
+        
+   
+
+</body>
+
+</html>
